@@ -1,112 +1,124 @@
-<html>
+<!doctype html>
+<html lang="eng">
     <head>
-        <!-- Our unique tag to identify the solution -->
-        <bds />
-        <link rel="stylesheet" href="index.css" />
-        <script src="index.js" defer></script>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>BigDevSoon password_generator</title>
 
         <!-- TailwindCSS for styling. Feel free to integrate other libraries as needed -->
-        <script src="https://cdn.tailwindcss.com"></script>
-        <!-- Google fonts -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <!-- <script src="https://cdn.tailwindcss.com"></script> -->
 
-        <!-- Add your external script links here, if any -->
+        <!-- Google fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+            rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="style.css" />
+        <script src="script.js" defer></script>
     </head>
 
     <body>
         <a href="password_generator.jpg">preview_image</a>
 
-<main id="main-first">
-        <h1>Generate password</h1>
-<!--  -->
-        <div class="generated-password">
-            <span class="label">GENERATED PASSWORD</span>
-            <span class="password-string">395jdowp3012</span>
-            <div class="icons">
-                <i>&#128196;</i>
-                <i>&#8634;</i>
+        <main id="main-first">
+            <h1>Generate password</h1>
+            <!-- generated password output, copy, regenerate -->
+            <div class="generated-password settings-container">
+                <label for="password-string" class="mute-font"
+                    >GENERATED PASSWORD</label
+                >
+                <div class="setting sub-container">
+                    <span class="password-string" id="password-string">
+                        395jdowp3012
+                    </span>
+                    <span class="button-group">
+                        <button id="copy-btn" title="Copy to clipboard">
+                            📋
+                        </button>
+                        <button id="regenerate-btn" title="Regenerate">
+                            🔄
+                        </button>
+                    </span>
+                </div>
             </div>
-        </div>
-<!--  -->
-        <div class="input-group">
-            <div class="length-container">
-                <span class="label">CHARACTER LENGTH</span>
-                <span class="length-value">12</span>
+            <!-- character length slider -->
+            <div class="settings-container">
+                <div id="slider-header" class="length-container sub-container">
+                    <label for="slider-value" class="mute-font"
+                        >CHARACTER LENGTH</label
+                    >
+                    <!--display slider value with js-->
+                    <span class="slider-value" id="slider-value">javascript</span>
+                </div>
+                <div class="slider-wrapper">
+                    <span class="slider-min-max">5</span>
+                    <input
+                        type="range"
+                        name="range-slider"
+                        id="range-slider"
+                        min="5"
+                        max="20"
+                        value="10"
+                        class="testclass range-slider"
+                    />
+                    <span class="slider-min-max">20</span>
+                </div>
             </div>
-            <input type="range" name="string-length" id="string-length" min="6" max="20" value="12">
-        </div>
-<!--  -->
-        <div class="settings-container">
-            <div class="setting">
-                <span class="setting-text">Include uppercase letters</span>
-                <input type="checkbox" name="checkbox" id="" checked>
-            </div>
-            <div class="setting">
-                <span class="setting-text">Include lowercase letters</span>
-                <input type="checkbox" name="checkbox" id="" checked>
-            </div>
-            <div class="setting">
-                <span class="setting-text">Include numbers</span>
-                <input type="checkbox" name="checkbox" id="" checked>
-            </div>
-            <div class="setting">
-                <span class="setting-text">Include symbols</span>
-                <input type="checkbox" name="checkbox" id="" checked>
-            </div>
+            <!--  -->
+            <label for="settings-container" class="mute-font">SETTINGS</label>
+            <div class="settings-container">
+                <div class="setting">
+                    <label class="setting-label" for="uppercase-toggle"
+                        >Include uppercase letters</label
+                    >
+                    <input
+                        type="checkbox"
+                        name="checkbox"
+                        id="uppercase-toggle"
+                        checked
+                    />
+                </div>
+                <div class="setting">
+                    <label class="setting-label" for="lowercase-toggle"
+                        >Include lowercase letters</label
+                    >
+                    <input
+                        type="checkbox"
+                        name="checkbox"
+                        id="lowercase-toggle"
+                        checked
+                    />
+                </div>
+                <div class="setting">
+                    <label class="setting-label" for="numbers-toggle"
+                        >Include numbers</label
+                    >
+                    <input
+                        type="checkbox"
+                        name="checkbox"
+                        id="numbers-toggle"
+                        checked
+                    />
+                </div>
+                <div class="setting">
+                    <label class="setting-label" for="symbols-toggle"
+                        >Include symbols</label
+                    >
+                    <input
+                        type="checkbox"
+                        name="checkbox"
+                        id="symbols-toggle"
+                        checked
+                    />
+                </div>
 
-            <button class="generate-btn" id="generate-btn">Generate password</button>
-
- </div>
- </div>
- </div>
- </main>
-<hr>
-<!-- backup -->
-        <a href="password_generator.jpg">preview_image</a>
-
-        <h1>Generate password</h1>
-
-        <div class="generated-password">
-            <span class="label">GENERATED PASSWORD</span>
-            <span class="password-string">395jdowp3012</span>
-            <div class="icons">
-                <i>&#128196;</i>
-                <i>&#8634;</i>
+                <button class="generate-btn" id="generate-btn">
+                    Generate password
+                </button>
             </div>
-        </div>
-
-        <div class="input-group">
-            <div class="length-container">
-                <span class="label">CHARACTER LENGTH</span>
-                <span class="length-value">12</span>
-            </div>
-            <input type="range" name="string-length" id="string-length" min="6" max="20" value="12">
-        </div>
-        <div class="settings-container">
-            <div class="setting">
-                <span class="setting-text">Include uppercase letters</span>
-                <input type="checkbox" name="checkbox" id="" checked>
-            </div>
-            <div class="setting">
-                <span class="setting-text">Include lowercase letters</span>
-                <input type="checkbox" name="checkbox" id="" checked>
-            </div>
-            <div class="setting">
-                <span class="setting-text">Include numbers</span>
-                <input type="checkbox" name="checkbox" id="" checked>
-            </div>
-            <div class="setting">
-                <span class="setting-text">Include symbols</span>
-                <input type="checkbox" name="checkbox" id="" checked>
-            </div>
-
-            <button class="generate-btn" id="generate-btn">Generate password</button>
-
-        </div>
+        </main>
     </body>
 </html>

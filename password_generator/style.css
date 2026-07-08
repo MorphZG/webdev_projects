@@ -1,0 +1,79 @@
+:root {
+    --bg-color: #0b0612;
+    --accent-purple: #c355f5;
+    --track-gray: #3a3247;
+    --text-muted: #8b8098;
+    --main-purple: #26163b;
+}
+
+body {
+    display: flex;
+    padding: 20px;
+    margin: 10px;
+    background-color: #f7e8ff;
+    box-sizing: border-box;
+    font-family: Roboto, sans-serif;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.mute-font {
+    font-weight: 700;
+    font-size: 0.8rem;
+    color: rgb(114, 114, 114);
+}
+
+#main-first {
+    background-color: var(--bg-color);
+    color: antiquewhite;
+    border-radius: 5%;
+    padding: 20px;
+}
+
+.sub-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.setting {
+    background-color: var(--main-purple);
+    margin: 10px;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+#generate-btn {
+    margin: 30px 10px 10px 10px;
+    padding: 10px 90px 10px 90px;
+    background-color: rgb(210, 113, 255);
+    border-radius: 5px;
+}
+
+/* range slider - wrapper */
+.slider-wrapper {
+    background-color: var(--main-purple);
+    border-radius: 20px;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* range slider */
+input[type="range"] {
+    width: 100%;
+    height: 6px;
+    border-radius: 3px;
+    background: linear-gradient(
+        to right,
+        var(--accent-purple) 0%,
+        var(--accent-purple) var(--progress, 0%),
+        var(--track-gray) var(--progress, 0%),
+        var(--track-gray) 100%
+    );
+}
+
+/* checkbox */
+input[type="checkbox"] {
+    color: var(--accent-purple);
+}

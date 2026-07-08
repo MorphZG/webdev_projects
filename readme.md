@@ -7,6 +7,8 @@ This repository will hold simple web apps and projects you can use for practice.
 ## Projects
 
 - [x] [Counter](./counter/)
+- [x] [Password generator](./password_generator/)
+- [ ] [Profile card](./profile_card/) - _in progress_
 - [ ] [Blog preview card](./blog_preview_card/)
 - [ ] [Blog landing page](./blogr_landing_page/)
 - [ ] [Browser extension manager](./browser_extensions_manager/)
@@ -15,8 +17,6 @@ This repository will hold simple web apps and projects you can use for practice.
 - [ ] [Markdown to html converter](./markdown_html_converter/)
 - [ ] [Newsletter sign up](./newsletter_sign_up/)
 - [ ] [Newsletter sign up alt](./newsletter-sign_up_alt/)
-- [ ] [Password generator](./password_generator/) - _in progress_
-- [ ] [Profile card](./profile_card/) - _in progress_
 - [ ] [Python quiz app](./python_quiz_app/)
 - [ ] [Random review](./random_review/)
 - [ ] [Typing speed test](./typing_speed_test/)
