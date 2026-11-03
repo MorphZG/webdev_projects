@@ -11,6 +11,7 @@ Feel free fork the repository, clone it to your machine and try complete somethi
 ## Projects
 
 - [x] [Counter](./counter/)
+- [ ] [Calculator](./calculator)
 - [ ] [Password generator](./password_generator/) - _in progress_
 - [ ] [Password generator, alternate](./password_generator02/)
 - [ ] [Profile card](./profile_card/)
