@@ -1,6 +1,6 @@
 # Profile card
 
-Project idea and instructions can be found at [app.bigdevsoon.me/challenges/password-generator](https://app.bigdevsoon.me/challenges/password-generator/)
+Project idea is taken from [app.bigdevsoon.me](https://app.bigdevsoon.me). Full instructions can be found at [app.bigdevsoon.me/challenges/password-generator](https://app.bigdevsoon.me/challenges/password-generator/)
 
 ## User story
 

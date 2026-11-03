@@ -10,7 +10,7 @@ const charSets = {
 let availableChars = charSets.uppercase + charSets.lowercase + charSets.numbers;
 
 // DOM elements
-let passwordDisplay = document.getElementById("password-string");
+let passwordOutput = document.getElementById("password-string");
 let copyBtn = document.getElementById("copy-btn");
 let regenerateBtn = document.getElementById("regenerate-btn");
 
